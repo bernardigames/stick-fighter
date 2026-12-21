@@ -1,0 +1,10 @@
+{
+  "name": "stick-fighter",
+  "version": "1.0.0",
+  "description": "Stick Fighter — an animated stick-figure rock/paper/scissors fighting game",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node scripts/serve.js"
+  }
+}
