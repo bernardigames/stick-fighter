@@ -1,0 +1,13 @@
+{
+  "name": "stick-fighter",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    {
+      "pattern": "stickfighter.bernardi.games",
+      "custom_domain": true
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 # Dependencies
 node_modules/
 
-# Local Netlify folder
+# Local Cloudflare & Netlify folders
+.wrangler/
+.cloudflare/
 .netlify/
 
 # Environment variables

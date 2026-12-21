@@ -1,0 +1,14 @@
+.git
+.gitignore
+.netlify
+.wrangler
+.cloudflare
+README.md
+LICENSE
+netlify.toml
+wrangler.jsonc
+.assetsignore
+package.json
+package-lock.json
+scripts
+test

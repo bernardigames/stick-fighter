@@ -1,7 +1,5 @@
 # Stick Fighter
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/94370dba-fd4d-4646-a709-07e7dca6edaf/deploy-status)](https://app.netlify.com/projects/stick-fighter-bernardi/deploys)
-
 An animated stick-figure dojo fighting game built on Rock/Paper/Scissors mechanics.
 
 **Play live:** [https://stickfighter.bernardi.games](https://stickfighter.bernardi.games)
@@ -52,7 +50,8 @@ npm test
 .
 ├── index.html                              # Main HTML layout, arena SVG, and Play Again modal
 ├── styles.css                              # Ink-dojo theme, layout, transitions, and reduced-motion styles
-├── netlify.toml                            # Netlify publish configuration
+├── wrangler.jsonc                          # Cloudflare Workers Static Assets & custom domain config
+├── .assetsignore                           # Files excluded from static asset uploads
 ├── src/
 │   ├── game-engine.js                      # RPS matchup rules, HP/KO logic, and streak persistence
 │   ├── stick-figure.js                     # Articulated SVG stick-figure rig, poses, and VFX
@@ -67,7 +66,7 @@ npm test
 
 ## Deployment
 
-Pushes to `main` are automatically deployed to Netlify and served at [https://stickfighter.bernardi.games](https://stickfighter.bernardi.games).
+Pushes to `main` are automatically deployed to Cloudflare Workers Static Assets and served at [https://stickfighter.bernardi.games](https://stickfighter.bernardi.games).
 
 ## License
 
