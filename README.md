@@ -62,6 +62,7 @@ npm test
 ├── scripts/
 │   └── serve.js                            # Lightweight local static server
 └── test/
+    ├── app.test.js                         # UI visibility tests for the mute icons and Play Again button
     └── game-engine.test.js                 # Unit tests for matchups, damage, KOs, and streak persistence
 ```
 

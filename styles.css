@@ -31,6 +31,11 @@
   box-sizing: border-box;
 }
 
+/* Author display rules (e.g. .inline-rematch) outrank the browser's own [hidden] rule, which also skips SVG. */
+[hidden] {
+  display: none !important;
+}
+
 html,
 body {
   margin: 0;
@@ -139,6 +144,20 @@ body {
 
 .icon-btn:hover {
   background: var(--bg-card-hover);
+}
+
+/* Reserve the width of the longer label so toggling mute never reflows the header. */
+.icon-btn-label {
+  text-align: start;
+  white-space: nowrap;
+}
+
+.icon-btn-label::after {
+  content: "Unmute SFX";
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
 }
 
 /* Focus Indicators */
@@ -711,6 +730,22 @@ dialog.match-dialog[open]:where(:not([data-closing])) {
 }
 
 /* Responsive adjustments */
+/* Tighter stats make room for the reserved mute label, so the header wraps no sooner than before. */
+@media (max-width: 660px) {
+  .hud-stats {
+    gap: 6px;
+  }
+
+  .stat-pill {
+    gap: 4px;
+    padding-inline: 8px;
+  }
+
+  .stat-label {
+    letter-spacing: 0;
+  }
+}
+
 @media (max-width: 580px) {
   .app-shell {
     padding: 12px 12px 20px;

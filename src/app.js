@@ -170,7 +170,6 @@
     dialogCurrentStreak.textContent = String(result.currentStreak);
     dialogBestStreak.textContent = String(result.bestStreak);
 
-    inlineRematch.hidden = false;
     matchDialog.showModal();
   }
 
@@ -263,8 +262,9 @@
     const nextMuted = !sound.isMuted();
     sound.setMuted(nextMuted);
     muteLabel.textContent = nextMuted ? 'Unmute SFX' : 'Mute SFX';
-    soundOnIcon.hidden = nextMuted;
-    soundOffIcon.hidden = !nextMuted;
+    // SVG elements have no .hidden property, so set the attribute itself.
+    soundOnIcon.toggleAttribute('hidden', nextMuted);
+    soundOffIcon.toggleAttribute('hidden', !nextMuted);
   });
 
   // Native <dialog> form submission & Esc cancel handling
@@ -288,6 +288,9 @@
     matchDialog.returnValue = '';
     if (choice === 'play-again') {
       startNewMatch();
+    } else {
+      // Dismissed without a rematch: offer the inline button instead.
+      inlineRematch.hidden = false;
     }
   });
 
