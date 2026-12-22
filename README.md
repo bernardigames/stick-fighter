@@ -50,6 +50,7 @@ npm test
 .
 ├── index.html                              # Main HTML layout, arena SVG, and Play Again modal
 ├── styles.css                              # Ink-dojo theme, layout, transitions, and reduced-motion styles
+├── favicon.svg                             # Stick-fighter browser tab icon
 ├── wrangler.jsonc                          # Cloudflare Workers Static Assets & custom domain config
 ├── .assetsignore                           # Files excluded from static asset uploads
 ├── src/
